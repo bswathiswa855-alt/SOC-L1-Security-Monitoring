@@ -2,7 +2,7 @@
 
 ## About This Project
 
-Hi! 👋 Welcome to my SOC Level 1 Security Monitoring project.
+Hi!  Welcome to my SOC Level 1 Security Monitoring project.
 
 I created this project to gain practical experience in cybersecurity and understand how a Security Operations Center (SOC) analyst monitors security events, investigates suspicious activities and handles potential security incidents.
 
